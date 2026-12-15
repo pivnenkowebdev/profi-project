@@ -5,7 +5,7 @@
     position: fixed;
     top: 0;
     left: 0;
-    z-index: 10;
+    z-index: 100;
     background-color: $white;
     padding: 20px 0;
     box-shadow: 0 1px 0 rgba(13, 6, 24, 0.06);
@@ -168,4 +168,9 @@
     .menu__list {
         gap: 26px;
     }
+}
+
+// логотип в футере не должен вылезать поверх шапки
+.footer .logo {
+    z-index: auto;
 }
