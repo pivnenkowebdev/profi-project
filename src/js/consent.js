@@ -70,7 +70,7 @@ function createBanner() {
       Cookie и пиксель Meta показывают, какая реклама действительно приводит родителей, —
       так я трачу меньше на рекламу и больше времени уделяю урокам.
       Включаются только с вашего согласия, отозвать можно в любой момент.
-      <a href="/legal/privacy.html#cookies">Подробнее</a>
+      <a href="/legal/privacy.html#cookies">Подробнее</a> · <a href="/legal/consent.html">Текст согласия</a>
     </p>
     <div class="cookie-banner__actions">
       <button type="button" class="cookie-banner__btn" data-consent="denied">Отказаться</button>
