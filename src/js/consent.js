@@ -113,9 +113,9 @@ document.querySelectorAll("[data-cookie-settings]").forEach((button) => {
   });
 });
 
-// Событие Contact — клик по ссылке на Telegram (только если пиксель включён)
+// Событие Contact — клик по ссылке на Telegram или WhatsApp (только если пиксель включён)
 document.addEventListener("click", (event) => {
-  if (event.target.closest('a[href*="t.me/"]') && window.fbq) {
+  if (event.target.closest('a[href*="t.me/"], a[href*="wa.me/"]') && window.fbq) {
     window.fbq("track", "Contact");
   }
 });
